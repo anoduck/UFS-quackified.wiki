@@ -1,0 +1,1 @@
+The work and information provided in this repository and wiki are purely for educational purposes only (cough, cough), Facebook strictly forbids scraping and can result in being banned from the site by an utter tight wad. We are not responsible for any damages or legal actions that may or may not arise. You have been advised. Have fun!
