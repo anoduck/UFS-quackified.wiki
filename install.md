@@ -17,6 +17,9 @@ sudo pip3 install -r requirements.txt
 
 4. Change Directory to the scraper folder inside of the repo you just cloned and copy `input.txt.example` to `scraper/input.txt` and copy `credentials.yml.example` to `scraper/credentials.yml`. Then open up those files making desired changes.
 
+__Note on input.txt:__
+What goes in this file is solely the username of a profile you would like to scrape, one username per line, of course. Do not include an url or the actual name of the profile, you will get an error that way. For example to scrape sleepy Joe "Not the Real President" Biden's profile, you would write `trump_won` or for Kamala "Not the Real Vice President" Harris's profile you would write `Kamala_is_afraid_of_the_border`. You get the drift...
+
 ```bash
 cd path/to/cloned/repo/UFS-Quackified
 cp input.txt.example scraper/input.txt
