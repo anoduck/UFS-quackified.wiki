@@ -8,21 +8,33 @@
 
 2. make sure that you have geckodriver installed and that it is `/usr/local/bin/geckodriver`. If not, you will have to open the script itself and modify this.
 
-3. Install all the necessary requirements by opening photo-scraper.py and reading them from the top of the file. The requirements.txt file has been completely ignored during development.
-
-4. Change Directory to the repo you just cloned and copy `input.txt.example` to `scraper/input.txt` and copy `credentials.yml.example` to `scraper/credentials.yml`. Then open up those files making desired changes.
+3. Install all the necessary requirements from the requirements.txt file.
 
 ```bash
-cd to/the/repository/Ultimate-Facebook-Scraper
+sudo pip3 install -r requirements.txt
+```
+(If you discover there is a requirement not mentioned in the requirements.txt, please open an issue on github.)
+
+4. Change Directory to the scraper folder inside of the repo you just cloned and copy `input.txt.example` to `scraper/input.txt` and copy `credentials.yml.example` to `scraper/credentials.yml`. Then open up those files making desired changes.
+
+```bash
+cd path/to/cloned/repo/UFS-Quackified
+cp input.txt.example scraper/input.txt
+cp credentials.yml.example scraper/credentials.yml
+cd scraper
 nvim input.txt
 # make edits then
 nvim credentials.yml
 # Enter credential information
 ```
 
-5. Currently the script is ran from IDLE3. If you do not have it, then acquire it. Open the script file within IDLE3 and press `f5` to run it.
+5. Run the photo scraper.
 
-6. Watch it scrape away for a few, then you might want to go do something more productive for a while.
+```bash
+python3 photo-scraper.py
+```
+
+6. Watch it scrape away for a few, then I suggest you move to another workspace and forget about it for the next 24 hours. 
 
 7. If for some reason you discover that your profile has been blocked for using this script or a feature on the book of face has been disabled preventing you from successfully completing the scrape. Please submit a new issue to this repository so that we may make concessions and corrections to prevent this from further occurring again. 
 
